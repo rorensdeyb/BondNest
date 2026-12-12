@@ -6,6 +6,20 @@ The system was developed as a **second-year level, unfinished project**. It is n
 
 **Author:** Tolentino, Lawrence Dave P.
 
+## Live Demo (try it now)
+
+**URL:** https://bondnest.up.railway.app/
+
+Use these pre-configured demo accounts to log in and explore the system right away:
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Admin | `Admin` | `Adm1nUser2026@` |
+| User | `Guest1` | `GvestUser2026@` |
+| User | `Guest2` | `GvestUser2026@` |
+
+> These credentials are intentionally public so recruiters and reviewers can explore the system. They are demo-only accounts — no real user data.
+
 ---
 
 ## Key Features
@@ -102,20 +116,7 @@ Live app: **https://bondnest.up.railway.app/**
 
 ## Quick Testing Accounts
 
-For quick testing of the system, you may use the following pre-configured accounts:
-
-**User Accounts:**
-- Username: `Guest1`
-- Password: `GvestUser2026@`
-
-- Username: `Guest2`
-- Password: `GvestUser2026@`
-
-**Admin Account:**
-- Username: `Admin`
-- Password: `Adm1nUser2026@`
-
-> **Note:** These accounts are for testing purposes only. In a production environment, always use strong, unique credentials and enable OTP verification.
+See the **Live Demo** section near the top of this README for the live URL and demo credentials.
 
 ---
 
